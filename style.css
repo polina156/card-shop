@@ -29,3 +29,65 @@ max-width: 1200px;
 margin: 0 auto;
 padding: 0 24px;
 }
+.header {
+background: rgba(18, 18, 18, 0.85);
+backdrop-filter: blur(10px);
+padding: 16px 0;
+position: sticky;
+top: 0;
+z-index: 100;
+border-bottom: 1px solid var(--border-color);
+}
+
+.header-content {
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+.logo {
+font-family: 'Syncopate', sans-serif;
+font-size: 18px;
+font-weight: 700;
+text-transform: uppercase;
+letter-spacing: 1px;
+}
+
+.search-container {
+display: flex;
+align-items: center;
+background: var(--surface-color);
+border: 1px solid var(--border-color);
+border-radius: 50px;
+padding: 4px 16px;
+width: 350px;
+transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.search-container:focus-within {
+border-color: var(--accent-color);
+box-shadow: 0 0 0 2px rgba(204, 255, 0, 0.2);
+}
+
+.search-input {
+border: none;
+background: transparent;
+outline: none;
+width: 100%;
+padding: 8px 0;
+font-size: 15px;
+color: var(--text-main);
+}
+
+.search-input::placeholder {
+color: var(--text-muted);
+}
+
+.search-btn {
+background: none;
+border: none;
+cursor: pointer;
+font-size: 16px;
+color: var(--text-muted);
+padding-left: 8px;
+}

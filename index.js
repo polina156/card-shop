@@ -41,4 +41,25 @@ let products = [
         category: "cat1",
         image: "худи.jpg"
     }
-]; А
+]; 
+function renderProducts(productsToRender) {
+const grid = document.getElementById('products-grid');
+grid.innerHTML = '';
+
+if (productsToRender.length === 0) {
+grid.innerHTML = '<p style="color: #a0a0a0; grid-column: 1 / -1;">Ничего не найдено </p>';
+return;
+}
+
+productsToRender.forEach(product => {
+const card = document.createElement('div');
+card.classList.add('product-card');
+card.innerHTML = `
+<img src="${product.image}" alt="${product.title}" class="product-image">
+<h3 class="product-title">${product.title}</h3>
+<div class="product-price">${product.price.toLocaleString('ru-RU')} ₽</div>
+<button class="add-to-cart-btn" data-id="${product.id}">+</button>
+`;
+grid.appendChild(card);
+});
+}

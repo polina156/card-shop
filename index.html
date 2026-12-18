@@ -1,46 +1,81 @@
 <!DOCTYPE html>
 <html lang="ru">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LEGIT-SHMOTKA</title>
-<link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LEGIT-SHMOTKA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <header class="header">
-    <div class="container header-content">
-    <div class="logo">LEGIT-SHMOTKA</div>
-    <div class="search-container">
-    <input type="text" id="search-input" class="search-input" placeholder="Поиск бренда или вещи...">
-    <button class="search-btn" id="search-btn">🔍</button>
-    </div>
-    </div>
+        <div class="container header-content">
+            <div class="logo">LEGIT-SHMOTKA</div>
+            <div class="search-container">
+                <input type="text" id="search-input" class="search-input" placeholder="Поиск бренда или вещи...">
+                <button class="search-btn" id="search-btn">🔍</button>
+            </div>
+        </div>
     </header>
     <main class="container main-layout">
-<aside class="sidebar">
-<h2>Фильтры</h2>
+        <aside class="sidebar">
+            <h2>Фильтры</h2>
 
-<div class="filter-group">
-<h3>Категории</h3>
-<label><input type="checkbox" class="category-filter" value="cat1"> Обувь и аксессуары</label>
-<label><input type="checkbox" class="category-filter" value="cat2"> Верхняя одежда</label>
-<label><input type="checkbox" class="category-filter" value="cat3"> Поло и кепки</label>
-</div>
+            <div class="filter-group">
+                <h3>Категории</h3>
+                <label><input type="checkbox" class="category-filter" value="cat1"> Обувь и аксессуары</label>
+                <label><input type="checkbox" class="category-filter" value="cat2"> Верхняя одежда</label>
+                <label><input type="checkbox" class="category-filter" value="cat3"> Поло и кепки</label>
+            </div>
 
-<div class="filter-group">
-<h3>Цена</h3>
-<div class="price-inputs">
-<input type="number" id="price-from" placeholder="От">
-<input type="number" id="price-to" placeholder="До">
-</div>
-</div>
-</aside>
+            <div class="filter-group">
+                <h3>Цена</h3>
+                <div class="price-inputs">
+                    <input type="number" id="price-from" placeholder="От">
+                    <input type="number" id="price-to" placeholder="До">
+                </div>
+            </div>
+        </aside>
 
-<section class="products-section">
-<div class="products-grid" id="products-grid"></div>
-</section>
-</main>
+        <section class="products-section">
+            <div class="products-grid" id="products-grid"></div>
+        </section>
+    </main>
+    <button class="fab-add-btn" id="open-modal-btn">+ Добавить товар</button>
 
+    <div class="modal-overlay" id="modal-overlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h2>Новый товар</h2>
+                <button class="modal-close" id="close-modal-btn">times;</button>
+            </div>
+            <form id="add-product-form">
+                <div class="form-group">
+                    <label>Название</label>
+                    <input type="text" id="new-title" placeholder="Например: Худи Adidas" required>
+                </div>
+                <div class="form-group">
+                    <label>Ссылка на фото</label>
+                    <input type="text" id="new-image" placeholder="Например: худи.jpg" required>
+                </div>
+                <div class="form-group">
+                    <label>Цена (₽)</label>
+                    <input type="number" id="new-price" placeholder="Например: 5000" required>
+                </div>
+                <div class="form-group">
+                    <label>Категория</label>
+                    <select id="new-category">
+                        <option value="cat1">Обувь и аксессуары</option>
+                        <option value="cat2">Верхняя одежда</option>
+                        <option value="cat3">Поло и кепки</option>
+                    </select>
+                </div>
+                <button type="submit" class="submit-btn">Добавить</button>
+            </form>
+        </div>
+    </div>
 </body>
+
 </html>

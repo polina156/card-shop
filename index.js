@@ -63,3 +63,20 @@ card.innerHTML = `
 grid.appendChild(card);
 });
 }
+function applyFilters() {
+const searchQuery = document.getElementById('search-input').value.toLowerCase().trim();
+const priceFrom = parseFloat(document.getElementById('price-from').value) || 0;
+const priceTo = parseFloat(document.getElementById('price-to').value) || Infinity;
+
+const selectedCategories = Array.from(document.querySelectorAll('.category-filter:checked'))
+.map(cb => cb.value);
+
+const filtered = products.filter(product => {
+const matchesSearch = product.title.toLowerCase().startsWith(searchQuery);
+const matchesCategory = selectedCategories.length === 0 || selectedCategories.includes(product.category);
+const matchesPrice = product.price >= priceFrom && product.price <= priceTo;
+return matchesSearch && matchesCategory && matchesPrice;
+});
+
+renderProducts(filtered);
+}

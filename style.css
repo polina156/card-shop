@@ -1,0 +1,31 @@
+:root {
+--bg-color: #121212;
+--surface-color: #1e1e1e;
+--text-main: #f8f9fa;
+--text-muted: #a0a0a0;
+--accent-color: #ccff00;
+--accent-hover: #aadd00;
+--border-color: #333333;
+--shadow-hover: 0 8px 24px rgba(204, 255, 0, 0.15);
+--radius: 8px;
+}
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+body {
+font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+background-color: var(--bg-color);
+color: var(--text-main);
+line-height: 1.5;
+-webkit-font-smoothing: antialiased;
+}
+
+.container {
+max-width: 1200px;
+margin: 0 auto;
+padding: 0 24px;
+}

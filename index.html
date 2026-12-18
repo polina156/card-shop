@@ -14,8 +14,33 @@
     <div class="search-container">
     <input type="text" id="search-input" class="search-input" placeholder="Поиск бренда или вещи...">
     <button class="search-btn" id="search-btn">🔍</button>
+    </div>
+    </div>
+    </header>
+    <main class="container main-layout">
+<aside class="sidebar">
+<h2>Фильтры</h2>
+
+<div class="filter-group">
+<h3>Категории</h3>
+<label><input type="checkbox" class="category-filter" value="cat1"> Обувь и аксессуары</label>
+<label><input type="checkbox" class="category-filter" value="cat2"> Верхняя одежда</label>
+<label><input type="checkbox" class="category-filter" value="cat3"> Поло и кепки</label>
+</div>
+
+<div class="filter-group">
+<h3>Цена</h3>
+<div class="price-inputs">
+<input type="number" id="price-from" placeholder="От">
+<input type="number" id="price-to" placeholder="До">
 </div>
 </div>
-</header>
+</aside>
+
+<section class="products-section">
+<div class="products-grid" id="products-grid"></div>
+</section>
+</main>
+
 </body>
 </html>
